@@ -23,4 +23,5 @@ ImportError: No module named 'quamash'
 
 终于打开。
 
-**Ubuntu15.10里自带3个python版本，分别是python2.7 3.4 3.5。 看来安装后PyQt5组件安到了python3.5中，所以只能从python3.5中启动。**
+> Ubuntu15.10里自带3个python版本，分别是python2.7 3.4 3.5。 可能是因为 `quamash` 库安装到了python3.5中
+
