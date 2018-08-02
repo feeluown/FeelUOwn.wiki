@@ -9,3 +9,6 @@
 
 ### 在 Emacs 中使用
 [![Video Show](http://img.youtube.com/vi/-JFXo0J5D9E/0.jpg)](https://youtu.be/-JFXo0J5D9E)
+
+### 在 tmux statusline 中显示正在播放的曲目
+![image](https://user-images.githubusercontent.com/4962134/43565894-1586891e-965f-11e8-9cde-50973acfb573.png)
