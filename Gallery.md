@@ -12,3 +12,6 @@
 
 ### 在 tmux statusline 中显示正在播放的曲目
 ![image](https://user-images.githubusercontent.com/4962134/43565894-1586891e-965f-11e8-9cde-50973acfb573.png)
+
+### 在 slack status 显示正在听的曲目
+![image](https://user-images.githubusercontent.com/4962134/43578665-0d148af6-9682-11e8-9d95-4cd1d3c1e0b9.png)
