@@ -1,6 +1,9 @@
 ### GNOME 桌面效果
 ![image](https://user-images.githubusercontent.com/4962134/43505615-14c51754-959a-11e8-909b-93e411a12b4a.png)
 
+#### xfce4 效果预览
+![image](https://user-images.githubusercontent.com/4962134/43623101-0fc29686-9712-11e8-9f94-0b2f780ebe1a.png)
+
 ### macOS  效果预览
 ![image](https://user-images.githubusercontent.com/4962134/43041767-ba8960a6-8d9c-11e8-891a-7d6520316535.png)
 
